@@ -263,6 +263,8 @@ email                              credits
 
 | Experiment | Topic | Where it lives in the code |
 |---|---|---|
+| 1 | Client-Server Dependencies and Spring Boot project setup | Maven project configuration and dependencies in `pom.xml`; `StudentManagementApplication` as the Spring Boot entry point; `HelloController` and the `GET /hello` endpoint; Spring Web and Spring Boot DevTools dependencies |
+| 2 | Student class and basic REST API endpoints | `Student.java`, `GET /student`, and `GET /students` in `HelloController`; the original hard-coded student list was later replaced with MySQL-backed retrieval through `StudentRepository`, and student IDs are now database-generated |
 | 3 | REST CRUD with JSON request bodies (initially an in-memory list) | Endpoints in `HelloController`; the list was replaced by the database in Experiment 4 |
 | 4 | MySQL connection, JPA entity, `JpaRepository` | `Student`, `StudentRepository`, `application.properties` |
 | 5 | Derived queries, pagination, sorting | `StudentRepository`, `/students/search/*`, `/students/page`, `/students/sort/name` |
